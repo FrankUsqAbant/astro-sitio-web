@@ -1,28 +1,60 @@
 ---
-import PostPreview from "../components/PostPreview.astro";
-import Title from "../components/Title.astro";
-import LayoutPost from "../layouts/LayoutPost.astro";
+import LayoutNoticias from "../layouts/LayoutNoticias.astro";
+import NoticiaHechizo from "../components/NoticiaHechizo.astro";
 
-const posts = await Astro.glob("./posts/*.md");
+const noticias = Object.values(
+  import.meta.glob<any>("./posts/*.md", { eager: true })
+).sort((a, b) => a.frontmatter.orden - b.frontmatter.orden);
 ---
 
-<LayoutPost title="Blog">
-  <section>
-    <Title title='Últimas noticias'></Title>
+<LayoutNoticias
+  title="Blog"
+  description="Tres noticias sobre Hogwarts Legacy. Cada una está bajo un hechizo que lanzas tú."
+>
+  <main>
     {
-      posts.map((post) => (
-        <PostPreview post={post} />
+      noticias.map((noticia, i) => (
+        <NoticiaHechizo noticia={noticia} primera={i === 0}>
+          {i === 0 && <h1>Tres noticias, tres hechizos</h1>}
+        </NoticiaHechizo>
       ))
     }
-  </section>
-</LayoutPost>
+  </main>
+  <canvas id="chispas" aria-hidden="true"></canvas>
+</LayoutNoticias>
+
+<script>
+  import "../scripts/hechizos.js";
+</script>
 
 <style>
-  section {
-    color: white;
-    margin-left: auto;
-    margin-right: auto;
+  main {
+    overflow: clip;
   }
 
-  .
+  h1 {
+    margin: 0 0 clamp(1.5rem, 5vh, 3.5rem);
+    color: var(--oro);
+    font-size: 1.5rem;
+    font-weight: 400;
+    font-style: italic;
+    line-height: 1.2;
+  }
+
+  #chispas {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 50;
+  }
+
+  @media (max-width: 899px) {
+    h1 {
+      margin: 0;
+      padding: 1.1rem 1.5rem;
+      text-align: center;
+    }
+  }
 </style>

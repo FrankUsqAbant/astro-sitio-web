@@ -11,7 +11,7 @@ Una web de práctica inspirada en el juego. [Astro](https://astro.build/) arma l
 | **Inicio** | Video de fondo, logo que flota y dos botones |
 | **Día y noche** | El botón del sol cambia toda la página y recuerda lo que elegiste |
 | **Tarjetas** | Tres, con su marco dorado; se levantan al pasar el cursor |
-| **Blog** | Noticias de ejemplo escritas en Markdown |
+| **Blog** | Tres noticias escritas en Markdown, cada una bajo un hechizo que se lanza dibujándolo (WebGL sin librerías) |
 | **FAQ** | Preguntas que se abren al tocarlas |
 
 ## Cómo funciona

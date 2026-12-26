@@ -1,23 +1,25 @@
 ---
-layout: ../../layouts/LayoutPost.astro
-title: Una nueva aventura ha comenzado
-author: Marcos Rivas
-description: "Warner Bros. Games ha anunciado el desarrollo de un nuevo juego basado en el universo de Harry Potter. El juego, que aún no tiene título confirmado, será un RPG de mundo abierto en el que los jugadores podrán explorar Hogwarts y sus alrededores."
+layout: ../../layouts/LayoutNoticia.astro
+title: Un Hogwarts sin Harry Potter
+description: "El juego ocurre en el siglo XIX, antes de los libros. Harry todavía no ha nacido y el alumno nuevo eres tú."
+author: Frank Abanto
+pubDate: 2026-12-25
+orden: 1
+hechizo: lumos
 image:
-  url: "/assets/image-post-01.jpg"
-  alt: "Estudiante de Hogwarts con una escoba, junto a la biblioteca del castillo"
-pubDate: 2022-08-08
-tags: ["harry", "news"]
+  url: "/assets/noticias/lumos.webp"
+  alt: "Un estudiante de Gryffindor levanta su varita encendida en la tienda de varitas, junto al vendedor"
+fuentes:
+  - nombre: Preguntas frecuentes oficiales de Hogwarts Legacy
+    url: https://hogwartslegacy.warnerbrosgames.com/faq
 ---
 
-# Nuevo juego de Harry Potter en desarrollo
+Si entras a Hogwarts Legacy buscando a Harry, Ron o Hermione, no los vas a encontrar. El juego está ambientado en el siglo XIX, antes de la época que cuentan los libros. El castillo es el mismo, pero allí nadie ha oído hablar de ellos.
 
-![Estudiante de Hogwarts con una escoba, junto a la biblioteca del castillo](/astro-sitio-web/assets/image-post-01.jpg)
+Eso cambia la manera de jugar. No sigues los pasos de un héroe que ya conoces: creas a tu propio estudiante, eliges su casa al empezar y decides qué hace cuando una misión se complica.
 
-Warner Bros. Games ha anunciado el desarrollo de un nuevo juego basado en el universo de Harry Potter. El juego, que aún no tiene título confirmado, será un RPG de mundo abierto en el que los jugadores podrán explorar Hogwarts y sus alrededores.
+La historia te lleva detrás de una verdad oculta del mundo mágico. Por el camino aprendes hechizos, preparas pociones y domas bestias.
 
-El juego se ambientará en el siglo XIX, mucho antes de los eventos de la serie de libros de Harry Potter. Los jugadores podrán crear su propio personaje y asistir a clases de magia en Hogwarts, aprender nuevos hechizos y enfrentarse a criaturas mágicas peligrosas.
+## ¿La escribió J. K. Rowling?
 
-El juego está siendo desarrollado por Avalanche Software, el estudio detrás de títulos como Disney Infinity y Cars 3: Driven to Win. Aún no se ha anunciado una fecha de lanzamiento oficial, pero se espera que salga a la venta en algún momento de los próximos años.
-
-Los fans de Harry Potter han mostrado una gran emoción ante el anuncio de este nuevo juego, y muchos están ansiosos por explorar el mundo mágico de Hogwarts en una experiencia de juego completamente nueva.
+No. Según las preguntas frecuentes oficiales, ella no participó en la creación del juego. El estudio sí trabajó junto a su equipo, para que la historia encajara con el resto de su mundo.

@@ -1,21 +1,27 @@
 ---
-layout: ../../layouts/LayoutPost.astro
-title: Un nuevo elemento para jugar
-author: Marcos Rivas
-description: "Warner Bros. Games ha anunciado el desarrollo de un nuevo juego basado en el universo de Harry Potter. El juego, que aún no tiene título confirmado, será un RPG de mundo abierto en el que los jugadores podrán explorar Hogwarts y sus alrededores."
+layout: ../../layouts/LayoutNoticia.astro
+title: Hay escobas, pero no hay quidditch
+description: "Puedes volar alrededor del castillo y competir en carreras. El deporte más famoso de la magia se quedó fuera."
+author: Frank Abanto
+pubDate: 2026-12-25
+orden: 2
+hechizo: levioso
 image:
-  url: "/assets/image-post-02.jpg"
-  alt: "Patio y torres del castillo de Hogwarts"
-pubDate: 2022-08-08
-tags: ["harry", "news"]
+  url: "/assets/noticias/levioso.webp"
+  alt: "Una estudiante de Hufflepuff muestra su escoba a un compañero, junto a la biblioteca del castillo"
+fuentes:
+  - nombre: Preguntas frecuentes oficiales de Hogwarts Legacy
+    url: https://hogwartslegacy.warnerbrosgames.com/faq
+  - nombre: "VGC: el quidditch no se podrá jugar"
+    url: https://www.videogameschronicle.com/news/quidditch-wont-be-playable-in-hogwarts-legacy-its-been-confirmed
 ---
 
-# Nuevo juego de Harry Potter en desarrollo
+Uno de los primeros tráilers mostraba el campo de quidditch y a alguien con uniforme de jugador. Era lógico esperar un partido. En septiembre de 2022, la web oficial lo aclaró: no se puede jugar.
 
-Warner Bros. Games ha anunciado el desarrollo de un nuevo juego basado en el universo de Harry Potter. El juego, que aún no tiene título confirmado, será un RPG de mundo abierto en el que los jugadores podrán explorar Hogwarts y sus alrededores.
+| Con la escoba sí | Con la escoba no |
+| --- | --- |
+| Volar para moverte por el mapa | Jugar un partido de quidditch |
+| Competir en desafíos de carreras | Volar con amigos: no hay modo en línea |
+| Descubrir los alrededores del castillo | |
 
-El juego se ambientará en el siglo XIX, mucho antes de los eventos de la serie de libros de Harry Potter. Los jugadores podrán crear su propio personaje y asistir a clases de magia en Hogwarts, aprender nuevos hechizos y enfrentarse a criaturas mágicas peligrosas.
-
-El juego está siendo desarrollado por Avalanche Software, el estudio detrás de títulos como Disney Infinity y Cars 3: Driven to Win. Aún no se ha anunciado una fecha de lanzamiento oficial, pero se espera que salga a la venta en algún momento de los próximos años.
-
-Los fans de Harry Potter han mostrado una gran emoción ante el anuncio de este nuevo juego, y muchos están ansiosos por explorar el mundo mágico de Hogwarts en una experiencia de juego completamente nueva.
+Hasta hoy la respuesta oficial no ha cambiado: sigue escrita igual en la web del juego.

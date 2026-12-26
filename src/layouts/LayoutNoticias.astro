@@ -1,0 +1,95 @@
+---
+import menuItems from "../data/menuItemsData";
+import MenuItemContainerView from "../components/MenuItemContainerView.astro";
+import MenuItemView from "../components/MenuItemView.astro";
+
+export interface Props {
+  title: string;
+  description?: string;
+}
+
+const { title, description } = Astro.props;
+---
+
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" type="image/svg+xml" href={import.meta.env.BASE_URL + "/favicon.svg"} />
+    <meta name="generator" content={Astro.generator} />
+    <title>{title}</title>
+    {description && <meta name="description" content={description} />}
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <MenuItemContainerView>
+      {
+        menuItems.map(({ icon, title, url }) => (
+          <MenuItemView icon={icon} title={title} url={url} />
+        ))
+      }
+    </MenuItemContainerView>
+    <slot />
+  </body>
+</html>
+
+<style is:global>
+  /* La foto viaja del Blog a la noticia y de vuelta */
+  @media (prefers-reduced-motion: no-preference) {
+    @view-transition {
+      navigation: auto;
+    }
+    ::view-transition-group(*) {
+      animation-duration: 0.6s;
+      animation-timing-function: cubic-bezier(0.4, 0, 0.1, 1);
+    }
+  }
+
+  :root {
+    --oro: rgb(255, 179, 0);
+    --alto-menu: 60px;
+  }
+  @media (min-width: 641px) {
+    :root {
+      --alto-menu: 113px;
+    }
+  }
+
+  html {
+    background-color: #0c1413;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Crimson Text", Georgia, serif;
+    font-size: 1.25rem;
+    line-height: 1.5;
+    color: #f3efe4;
+    overflow-x: clip;
+  }
+
+  /* Fondo quieto detrás de todo, sin estirarse con el largo de la página */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background: url(/assets/bg.webp) center top / cover;
+  }
+
+  body > nav {
+    view-transition-name: menu;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--oro);
+    outline-offset: 4px;
+  }
+</style>

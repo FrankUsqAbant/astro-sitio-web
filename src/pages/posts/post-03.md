@@ -1,21 +1,29 @@
 ---
-layout: ../../layouts/LayoutPost.astro
-title: Algunos consejos para vivir una mejor experiencia
-author: Marcos Rivas
-description: "Warner Bros. Games ha anunciado el desarrollo de un nuevo juego basado en el universo de Harry Potter. El juego, que aún no tiene título confirmado, será un RPG de mundo abierto en el que los jugadores podrán explorar Hogwarts y sus alrededores."
+layout: ../../layouts/LayoutNoticia.astro
+title: Se retrasó dos veces y vendió 40 millones
+description: "Iba a salir en 2021. Llegó en febrero de 2023 y ya superó los 40 millones de copias."
+author: Frank Abanto
+pubDate: 2026-12-25
+orden: 3
+hechizo: reparo
 image:
-  url: "/assets/image-post-03.jpg"
-  alt: "Dos estudiantes preparan una poción en un caldero"
-pubDate: 2022-08-08
-tags: ["harry", "news"]
+  url: "/assets/noticias/reparo.webp"
+  alt: "Una figura con túnica y varita encendida mira el castillo de Hogwarts entre la niebla"
+fuentes:
+  - nombre: "Gematsu: primer retraso, enero de 2021"
+    url: https://www.gematsu.com/2021/01/hogwarts-legacy-delayed-to-2022
+  - nombre: "GamesRadar: segundo retraso, agosto de 2022"
+    url: https://www.gamesradar.com/hogwarts-legacy-delayed-into-2023/
+  - nombre: "Gematsu: más de 40 millones, diciembre de 2025"
+    url: https://www.gematsu.com/2025/12/hogwarts-legacy-sales-top-40-million
 ---
 
-# Nuevo juego de Harry Potter en desarrollo
+<ol class="fechas">
+  <li><strong>Septiembre de 2020</strong> Se presenta junto a la PlayStation 5, con salida prevista para 2021.</li>
+  <li><strong>13 de enero de 2021</strong> Primer retraso. El equipo pide más tiempo y lo pasa a 2022.</li>
+  <li><strong>12 de agosto de 2022</strong> Segundo retraso, a pocos meses del estreno. La nueva fecha ya es de 2023.</li>
+  <li><strong>10 de febrero de 2023</strong> Sale en PlayStation 5, Xbox Series X/S y PC.</li>
+  <li><strong>Diciembre de 2025</strong> Warner Bros. Games anuncia más de 40 millones de copias vendidas.</li>
+</ol>
 
-Warner Bros. Games ha anunciado el desarrollo de un nuevo juego basado en el universo de Harry Potter. El juego, que aún no tiene título confirmado, será un RPG de mundo abierto en el que los jugadores podrán explorar Hogwarts y sus alrededores.
-
-El juego se ambientará en el siglo XIX, mucho antes de los eventos de la serie de libros de Harry Potter. Los jugadores podrán crear su propio personaje y asistir a clases de magia en Hogwarts, aprender nuevos hechizos y enfrentarse a criaturas mágicas peligrosas.
-
-El juego está siendo desarrollado por Avalanche Software, el estudio detrás de títulos como Disney Infinity y Cars 3: Driven to Win. Aún no se ha anunciado una fecha de lanzamiento oficial, pero se espera que salga a la venta en algún momento de los próximos años.
-
-Los fans de Harry Potter han mostrado una gran emoción ante el anuncio de este nuevo juego, y muchos están ansiosos por explorar el mundo mágico de Hogwarts en una experiencia de juego completamente nueva.
+Entre marzo y diciembre de 2025 sumó seis millones de copias, casi tres años después de salir.
