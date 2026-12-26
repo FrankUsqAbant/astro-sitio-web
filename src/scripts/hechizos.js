@@ -411,7 +411,7 @@ class Escena {
     this.punta.addEventListener("pointercancel", soltar);
 
     this.marco.addEventListener("pointermove", (ev) => {
-      if (ev.pointerType === "touch" && !traza) return;
+      if (ev.pointerType === "touch") return;
       const r = this.marco.getBoundingClientRect();
       this.raton.x = (ev.clientX - r.left) / r.width;
       this.raton.y = (ev.clientY - r.top) / r.height;
