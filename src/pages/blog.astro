@@ -8,7 +8,7 @@ const posts = await Astro.glob("./posts/*.md");
 
 <LayoutPost title="Blog">
   <section>
-    <Title title='Ultimas noticias'></Title>
+    <Title title='Últimas noticias'></Title>
     {
       posts.map((post) => (
         <PostPreview post={post} />

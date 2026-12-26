@@ -20,16 +20,6 @@ const cards = [
     description:
       "Experience the wizarding world in an unexplored era to uncover a hidden truth from its past. Battle against trolls, Dark Wizards, goblins, and more as you face a dangerous villain threatening the fate of the wizarding world.",
   },
-  {
-    title: "TITLE 4",
-    image: import.meta.env.BASE_URL + "/assets/game-info-panel-01.jpg",
-    description: "descripcion 4",
-  },
-  {
-    title: "TITLE 5",
-    image: import.meta.env.BASE_URL + "/assets/game-info-panel-01.jpg",
-    description: "descripcion 5",
-  },
 ];
 ---
 
@@ -57,6 +47,8 @@ const cards = [
     margin: 0 auto;
     color: var(--text-primary);
     padding: clamp(1rem, 3vw, 2rem);
+    /* El menú fijo no tapa la foto al llegar desde el botón del inicio */
+    scroll-margin-top: clamp(3.75rem, 5.5vw, 5rem);
   }
   
   .trailer {

@@ -5,14 +5,14 @@ author: Marcos Rivas
 description: "Warner Bros. Games ha anunciado el desarrollo de un nuevo juego basado en el universo de Harry Potter. El juego, que aún no tiene título confirmado, será un RPG de mundo abierto en el que los jugadores podrán explorar Hogwarts y sus alrededores."
 image:
   url: "/assets/image-post-01.jpg"
-  alt: 'The word "astro" against an illustration of planets and stars.'
+  alt: "Estudiante de Hogwarts con una escoba, junto a la biblioteca del castillo"
 pubDate: 2022-08-08
 tags: ["harry", "news"]
 ---
 
 # Nuevo juego de Harry Potter en desarrollo
 
-![Alt text](/assets/image-post-01.jpg "a title")
+![Estudiante de Hogwarts con una escoba, junto a la biblioteca del castillo](/astro-sitio-web/assets/image-post-01.jpg)
 
 Warner Bros. Games ha anunciado el desarrollo de un nuevo juego basado en el universo de Harry Potter. El juego, que aún no tiene título confirmado, será un RPG de mundo abierto en el que los jugadores podrán explorar Hogwarts y sus alrededores.
 
