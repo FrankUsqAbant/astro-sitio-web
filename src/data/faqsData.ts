@@ -1,4 +1,4 @@
-import { faq } from "../types/types";
+import type { faq } from "../types/types";
 
 const faqs: faq[] = [
   {
